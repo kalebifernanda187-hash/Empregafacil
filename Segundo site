@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Empregafacil</title>
+</head>
+<body style="font-family: Arial; text-align: center;">
+  <h1>EmpregaFácil</h1>
+  <p>Encontre seu emprego rápido e fácil!</p>
+  <button>Candidatar-se</button>
+</body>
+</html>
